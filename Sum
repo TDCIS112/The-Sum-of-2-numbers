@@ -1,0 +1,7 @@
+Start
+  input firstNumber
+  input secondNumber
+  sum = firstNumber + secondNumber
+  difference = firstNumber - secondNumber
+  output sum, difference
+stop
